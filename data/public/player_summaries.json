@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T22:41:20.944Z",
+  "updated_at": "2026-12-02T06:58:53.601Z",
   "season": 2026,
   "players": [
     {
@@ -170,68 +170,6 @@
         }
       ],
       "rc_year": 2018
-    },
-    {
-      "player_id": "666126",
-      "player_name": "Carlos Cortes",
-      "team": "ATH",
-      "current_season": {
-        "season": 2026,
-        "summary": "Carlos Cortes is having a season highlighted by 10 home runs, ..251 batting average, and  WAR.",
-        "stat_card": {
-          "WAR": "",
-          "AB": "343",
-          "H": "86",
-          "HR": "10",
-          "BA": "..251",
-          "R": "30",
-          "RBI": "43",
-          "SB": "2",
-          "OBP": "..318",
-          "SLG": "..397",
-          "OPS": "..715",
-          "OPS+": ""
-        }
-      },
-      "career": {
-        "summary": "Carlos Cortes has produced  career WAR with 14 home runs, 115 hits, and a ..263 batting average.",
-        "stat_card": {
-          "WAR": "",
-          "H": "115",
-          "HR": "14",
-          "BA": "..263",
-          "R": "41",
-          "RBI": "57",
-          "SB": "2",
-          "OBP": "..319",
-          "SLG": "..428",
-          "OPS": "..747",
-          "OPS+": ""
-        }
-      },
-      "checklist_years": [
-        {
-          "year": 2026,
-          "label": "2026 (RC)",
-          "is_rc_year": true
-        },
-        {
-          "year": 2020,
-          "label": "2020",
-          "is_rc_year": false
-        },
-        {
-          "year": 2019,
-          "label": "2019",
-          "is_rc_year": false
-        },
-        {
-          "year": 2018,
-          "label": "2018",
-          "is_rc_year": false
-        }
-      ],
-      "rc_year": 2026
     },
     {
       "player_id": "688297",
@@ -636,6 +574,88 @@
       "rc_year": 2025
     },
     {
+      "player_id": "643396",
+      "player_name": "Isiah Kiner-Falefa",
+      "team": "ATH",
+      "current_season": {
+        "season": 2026,
+        "summary": "Isiah Kiner-Falefa is having a season highlighted by 2 home runs, ..242 batting average, and  WAR.",
+        "stat_card": {
+          "WAR": "",
+          "AB": "161",
+          "H": "39",
+          "HR": "2",
+          "BA": "..242",
+          "R": "23",
+          "RBI": "16",
+          "SB": "8",
+          "OBP": "..322",
+          "SLG": "..311",
+          "OPS": "..633",
+          "OPS+": ""
+        }
+      },
+      "career": {
+        "summary": "Isiah Kiner-Falefa has produced  career WAR with 38 home runs, 854 hits, and a ..261 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "854",
+          "HR": "38",
+          "BA": "..261",
+          "R": "394",
+          "RBI": "302",
+          "SB": "108",
+          "OBP": "..311",
+          "SLG": "..347",
+          "OPS": "..658",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2018,
+          "label": "2018 (RC)",
+          "is_rc_year": true
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": 2018
+    },
+    {
       "player_id": "669372",
       "player_name": "J.T. Ginn",
       "team": "ATH",
@@ -827,37 +847,12 @@
       "rc_year": 2025
     },
     {
-      "player_id": "697812",
-      "player_name": "Joe Rock",
-      "team": "ATH",
-      "current_season": null,
-      "career": null,
-      "checklist_years": [
-        {
-          "year": 2026,
-          "label": "2026 (RC)",
-          "is_rc_year": true
-        },
-        {
-          "year": 2022,
-          "label": "2022",
-          "is_rc_year": false
-        },
-        {
-          "year": 2021,
-          "label": "2021",
-          "is_rc_year": false
-        }
-      ],
-      "rc_year": 2026
-    },
-    {
       "player_id": "811965",
       "player_name": "Joshua Kuroda-Grauer",
       "team": "ATH",
       "current_season": {
         "season": 2026,
-        "summary": "Joshua Kuroda-Grauer is currently 4th in batting average and 14th in OPS this season.",
+        "summary": "Joshua Kuroda-Grauer is currently 3rd in batting average and 12th in OPS this season.",
         "stat_card": {
           "WAR": "",
           "AB": "71",
@@ -1375,6 +1370,36 @@
         }
       ],
       "rc_year": 2025
+    },
+    {
+      "player_id": "476594",
+      "player_name": "Robert Stock",
+      "team": "ATH",
+      "current_season": null,
+      "career": {
+        "summary": "Robert Stock has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..000",
+          "SLG": "..000",
+          "OPS": "..000",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": null
     },
     {
       "player_id": "656240",
@@ -2104,6 +2129,88 @@
       "rc_year": 2024
     },
     {
+      "player_id": "657136",
+      "player_name": "Connor Wong",
+      "team": "PIT",
+      "current_season": {
+        "season": 2026,
+        "summary": "Connor Wong is having a season highlighted by 4 home runs, ..233 batting average, and  WAR.",
+        "stat_card": {
+          "WAR": "",
+          "AB": "210",
+          "H": "49",
+          "HR": "4",
+          "BA": "..233",
+          "R": "22",
+          "RBI": "25",
+          "SB": "3",
+          "OBP": "..308",
+          "SLG": "..348",
+          "OPS": "..656",
+          "OPS+": ""
+        }
+      },
+      "career": {
+        "summary": "Connor Wong has produced  career WAR with 27 home runs, 306 hits, and a ..243 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "306",
+          "HR": "27",
+          "BA": "..243",
+          "R": "158",
+          "RBI": "128",
+          "SB": "21",
+          "OBP": "..304",
+          "SLG": "..372",
+          "OPS": "..676",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2022,
+          "label": "2022 (RC)",
+          "is_rc_year": true
+        },
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        },
+        {
+          "year": 2018,
+          "label": "2018",
+          "is_rc_year": false
+        },
+        {
+          "year": 2017,
+          "label": "2017",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": 2022
+    },
+    {
       "player_id": "682848",
       "player_name": "Endy Rodríguez",
       "team": "PIT",
@@ -2263,56 +2370,39 @@
       "rc_year": 2026
     },
     {
-      "player_id": "687394",
-      "player_name": "Jack Brannigan",
+      "player_id": "676664",
+      "player_name": "JP Sears",
       "team": "PIT",
-      "current_season": {
-        "season": 2026,
-        "summary": "Jack Brannigan is having a season highlighted by 0 home runs, ..000 batting average, and  WAR.",
-        "stat_card": {
-          "WAR": "",
-          "AB": "1",
-          "H": "0",
-          "HR": "0",
-          "BA": "..000",
-          "R": "0",
-          "RBI": "0",
-          "SB": "0",
-          "OBP": "..000",
-          "SLG": "..000",
-          "OPS": "..000",
-          "OPS+": ""
-        }
-      },
-      "career": {
-        "summary": "Jack Brannigan has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
-        "stat_card": {
-          "WAR": "",
-          "H": "0",
-          "HR": "0",
-          "BA": "..000",
-          "R": "0",
-          "RBI": "0",
-          "SB": "0",
-          "OBP": "..000",
-          "SLG": "..000",
-          "OPS": "..000",
-          "OPS+": ""
-        }
-      },
+      "current_season": null,
+      "career": null,
       "checklist_years": [
+        {
+          "year": 2022,
+          "label": "2022 (RC)",
+          "is_rc_year": true
+        },
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
         {
           "year": 2023,
           "label": "2023",
           "is_rc_year": false
-        },
-        {
-          "year": 2022,
-          "label": "2022",
-          "is_rc_year": false
         }
       ],
-      "rc_year": null
+      "rc_year": 2022
     },
     {
       "player_id": "694378",
@@ -2942,7 +3032,7 @@
       "team": "PIT",
       "current_season": {
         "season": 2026,
-        "summary": "Nick Gonzales is currently 12th in hits and 16th in batting average this season.",
+        "summary": "Nick Gonzales is currently 13th in hits and 16th in batting average this season.",
         "stat_card": {
           "WAR": "",
           "AB": "551",
@@ -3089,6 +3179,26 @@
         }
       ],
       "rc_year": 2025
+    },
+    {
+      "player_id": "676510",
+      "player_name": "Nolan Hoffman",
+      "team": "PIT",
+      "current_season": null,
+      "career": null,
+      "checklist_years": [
+        {
+          "year": 2026,
+          "label": "2026 (RC)",
+          "is_rc_year": true
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": 2026
     },
     {
       "player_id": "665833",
@@ -3523,68 +3633,6 @@
       "rc_year": 2025
     },
     {
-      "player_id": "682997",
-      "player_name": "Tyler Callihan",
-      "team": "PIT",
-      "current_season": {
-        "season": 2026,
-        "summary": "Tyler Callihan is having a season highlighted by 3 home runs, ..211 batting average, and  WAR.",
-        "stat_card": {
-          "WAR": "",
-          "AB": "95",
-          "H": "20",
-          "HR": "3",
-          "BA": "..211",
-          "R": "13",
-          "RBI": "15",
-          "SB": "1",
-          "OBP": "..283",
-          "SLG": "..389",
-          "OPS": "..672",
-          "OPS+": ""
-        }
-      },
-      "career": {
-        "summary": "Tyler Callihan has produced  career WAR with 3 home runs, 21 hits, and a ..208 batting average.",
-        "stat_card": {
-          "WAR": "",
-          "H": "21",
-          "HR": "3",
-          "BA": "..208",
-          "R": "13",
-          "RBI": "16",
-          "SB": "1",
-          "OBP": "..277",
-          "SLG": "..376",
-          "OPS": "..653",
-          "OPS+": ""
-        }
-      },
-      "checklist_years": [
-        {
-          "year": 2025,
-          "label": "2025 (RC)",
-          "is_rc_year": true
-        },
-        {
-          "year": 2021,
-          "label": "2021",
-          "is_rc_year": false
-        },
-        {
-          "year": 2019,
-          "label": "2019",
-          "is_rc_year": false
-        },
-        {
-          "year": 2018,
-          "label": "2018",
-          "is_rc_year": false
-        }
-      ],
-      "rc_year": 2025
-    },
-    {
       "player_id": "696062",
       "player_name": "Wilber Dotel",
       "team": "PIT",
@@ -3637,6 +3685,66 @@
         }
       ],
       "rc_year": 2026
+    },
+    {
+      "player_id": "650556",
+      "player_name": "Bryan Abreu",
+      "team": "SD",
+      "current_season": null,
+      "career": {
+        "summary": "Bryan Abreu has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..000",
+          "SLG": "..000",
+          "OPS": "..000",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": null
     },
     {
       "player_id": "663773",
@@ -3807,7 +3915,7 @@
       "team": "SD",
       "current_season": {
         "season": 2026,
-        "summary": "Fernando Tatis Jr. is currently 2nd in hits, 6th in stolen bases, and 17th in runs this season.",
+        "summary": "Fernando Tatis Jr. is currently 3rd in hits, 6th in stolen bases, and 17th in runs this season.",
         "stat_card": {
           "WAR": "",
           "AB": "626",
@@ -3959,73 +4067,6 @@
         }
       ],
       "rc_year": 2023
-    },
-    {
-      "player_id": "669398",
-      "player_name": "Gage Workman",
-      "team": "SD",
-      "current_season": {
-        "season": 2026,
-        "summary": "Gage Workman is having a season highlighted by 2 home runs, ..171 batting average, and  WAR.",
-        "stat_card": {
-          "WAR": "",
-          "AB": "41",
-          "H": "7",
-          "HR": "2",
-          "BA": "..171",
-          "R": "3",
-          "RBI": "8",
-          "SB": "0",
-          "OBP": "..171",
-          "SLG": "..415",
-          "OPS": "..586",
-          "OPS+": ""
-        }
-      },
-      "career": {
-        "summary": "Gage Workman has produced  career WAR with 2 home runs, 10 hits, and a ..175 batting average.",
-        "stat_card": {
-          "WAR": "",
-          "H": "10",
-          "HR": "2",
-          "BA": "..175",
-          "R": "3",
-          "RBI": "10",
-          "SB": "1",
-          "OBP": "..190",
-          "SLG": "..368",
-          "OPS": "..558",
-          "OPS+": ""
-        }
-      },
-      "checklist_years": [
-        {
-          "year": 2025,
-          "label": "2025 (RC)",
-          "is_rc_year": true
-        },
-        {
-          "year": 2022,
-          "label": "2022",
-          "is_rc_year": false
-        },
-        {
-          "year": 2021,
-          "label": "2021",
-          "is_rc_year": false
-        },
-        {
-          "year": 2020,
-          "label": "2020",
-          "is_rc_year": false
-        },
-        {
-          "year": 2017,
-          "label": "2017",
-          "is_rc_year": false
-        }
-      ],
-      "rc_year": 2025
     },
     {
       "player_id": "657757",
@@ -4271,6 +4312,88 @@
         }
       ],
       "rc_year": 2021
+    },
+    {
+      "player_id": "680776",
+      "player_name": "Jarren Duran",
+      "team": "SD",
+      "current_season": {
+        "season": 2026,
+        "summary": "Jarren Duran is having a season highlighted by 20 home runs, ..207 batting average, and  WAR.",
+        "stat_card": {
+          "WAR": "",
+          "AB": "551",
+          "H": "114",
+          "HR": "20",
+          "BA": "..207",
+          "R": "66",
+          "RBI": "69",
+          "SB": "21",
+          "OBP": "..266",
+          "SLG": "..361",
+          "OPS": "..627",
+          "OPS+": ""
+        }
+      },
+      "career": {
+        "summary": "Jarren Duran has produced  career WAR with 70 home runs, 630 hits, and a ..254 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "630",
+          "HR": "70",
+          "BA": "..254",
+          "R": "349",
+          "RBI": "295",
+          "SB": "112",
+          "OBP": "..314",
+          "SLG": "..432",
+          "OPS": "..746",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2022,
+          "label": "2022 (RC)",
+          "is_rc_year": true
+        },
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": 2022
     },
     {
       "player_id": "687749",
@@ -4803,6 +4926,66 @@
       "rc_year": 2023
     },
     {
+      "player_id": "650633",
+      "player_name": "Michael King",
+      "team": "SD",
+      "current_season": null,
+      "career": {
+        "summary": "Michael King has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..000",
+          "SLG": "..000",
+          "OPS": "..000",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": null
+    },
+    {
       "player_id": "681190",
       "player_name": "Randy Vásquez",
       "team": "SD",
@@ -4927,7 +5110,7 @@
       "team": "SD",
       "current_season": {
         "season": 2026,
-        "summary": "Samad Taylor is currently 10th in batting average this season.",
+        "summary": "Samad Taylor is currently 9th in batting average this season.",
         "stat_card": {
           "WAR": "",
           "AB": "152",
@@ -4977,6 +5160,158 @@
         }
       ],
       "rc_year": 2024
+    },
+    {
+      "player_id": "673548",
+      "player_name": "Seiya Suzuki",
+      "team": "SD",
+      "current_season": {
+        "season": 2026,
+        "summary": "Seiya Suzuki is currently 17th in runs this season.",
+        "stat_card": {
+          "WAR": "",
+          "AB": "545",
+          "H": "147",
+          "HR": "26",
+          "BA": "..270",
+          "R": "96",
+          "RBI": "86",
+          "SB": "3",
+          "OBP": "..368",
+          "SLG": "..473",
+          "OPS": "..841",
+          "OPS+": ""
+        }
+      },
+      "career": {
+        "summary": "Seiya Suzuki has produced  career WAR with 113 home runs, 683 hits, and a ..269 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "683",
+          "HR": "113",
+          "BA": "..269",
+          "R": "374",
+          "RBI": "382",
+          "SB": "39",
+          "OBP": "..351",
+          "SLG": "..472",
+          "OPS": "..823",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2022,
+          "label": "2022 (RC)",
+          "is_rc_year": true
+        },
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        },
+        {
+          "year": 2017,
+          "label": "2017",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": 2022
+    },
+    {
+      "player_id": "669456",
+      "player_name": "Shane Bieber",
+      "team": "SD",
+      "current_season": null,
+      "career": {
+        "summary": "Shane Bieber has produced  career WAR with 0 home runs, 1 hits, and a ..067 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "1",
+          "HR": "0",
+          "BA": "..067",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..125",
+          "SLG": "..133",
+          "OPS": "..258",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2018,
+          "label": "2018 (RC)",
+          "is_rc_year": true
+        },
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        },
+        {
+          "year": 2016,
+          "label": "2016",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": 2018
     },
     {
       "player_id": "823550",
@@ -5032,6 +5367,88 @@
       "current_season": null,
       "career": null,
       "checklist_years": [],
+      "rc_year": null
+    },
+    {
+      "player_id": "664034",
+      "player_name": "Ty France",
+      "team": "SD",
+      "current_season": {
+        "season": 2026,
+        "summary": "Ty France is having a season highlighted by 21 home runs, ..295 batting average, and  WAR.",
+        "stat_card": {
+          "WAR": "",
+          "AB": "440",
+          "H": "130",
+          "HR": "21",
+          "BA": "..295",
+          "R": "59",
+          "RBI": "72",
+          "SB": "1",
+          "OBP": "..363",
+          "SLG": "..502",
+          "OPS": "..865",
+          "OPS+": ""
+        }
+      },
+      "career": {
+        "summary": "Ty France has produced  career WAR with 102 home runs, 906 hits, and a ..267 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "906",
+          "HR": "102",
+          "BA": "..267",
+          "R": "423",
+          "RBI": "436",
+          "SB": "4",
+          "OBP": "..338",
+          "SLG": "..414",
+          "OPS": "..752",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        }
+      ],
       "rc_year": null
     },
     {
@@ -6313,6 +6730,68 @@
       "rc_year": 2024
     },
     {
+      "player_id": "676609",
+      "player_name": "José Caballero",
+      "team": "SEA",
+      "current_season": {
+        "season": 2026,
+        "summary": "José Caballero is currently 8th in stolen bases this season.",
+        "stat_card": {
+          "WAR": "",
+          "AB": "411",
+          "H": "95",
+          "HR": "14",
+          "BA": "..231",
+          "R": "50",
+          "RBI": "51",
+          "SB": "34",
+          "OBP": "..290",
+          "SLG": "..365",
+          "OPS": "..655",
+          "OPS+": ""
+        }
+      },
+      "career": {
+        "summary": "José Caballero has produced  career WAR with 32 home runs, 320 hits, and a ..229 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "320",
+          "HR": "32",
+          "BA": "..229",
+          "R": "192",
+          "RBI": "157",
+          "SB": "153",
+          "OBP": "..309",
+          "SLG": "..348",
+          "OPS": "..657",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2023,
+          "label": "2023 (RC)",
+          "is_rc_year": true
+        },
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": 2023
+    },
+    {
       "player_id": "647304",
       "player_name": "Josh Naylor",
       "team": "SEA",
@@ -6783,7 +7262,7 @@
       "team": "SEA",
       "current_season": {
         "season": 2026,
-        "summary": "Michael Arroyo is currently 3rd in batting average and 8th in OPS this season.",
+        "summary": "Michael Arroyo is currently 2nd in batting average and 6th in OPS this season.",
         "stat_card": {
           "WAR": "",
           "AB": "35",
@@ -6834,46 +7313,6 @@
         {
           "year": 2023,
           "label": "2023",
-          "is_rc_year": false
-        }
-      ],
-      "rc_year": null
-    },
-    {
-      "player_id": "621074",
-      "player_name": "Michael Rucker",
-      "team": "SEA",
-      "current_season": null,
-      "career": {
-        "summary": "Michael Rucker has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
-        "stat_card": {
-          "WAR": "",
-          "H": "0",
-          "HR": "0",
-          "BA": "..000",
-          "R": "0",
-          "RBI": "0",
-          "SB": "0",
-          "OBP": "..000",
-          "SLG": "..000",
-          "OPS": "..000",
-          "OPS+": ""
-        }
-      },
-      "checklist_years": [
-        {
-          "year": 2024,
-          "label": "2024",
-          "is_rc_year": false
-        },
-        {
-          "year": 2023,
-          "label": "2023",
-          "is_rc_year": false
-        },
-        {
-          "year": 2017,
-          "label": "2017",
           "is_rc_year": false
         }
       ],
@@ -7244,7 +7683,7 @@
       "team": "SF",
       "current_season": {
         "season": 2026,
-        "summary": "Bo Davidson is currently 6th in batting average this season.",
+        "summary": "Bo Davidson is currently 5th in batting average this season.",
         "stat_card": {
           "WAR": "",
           "AB": "20",
@@ -7288,6 +7727,15 @@
           "is_rc_year": false
         }
       ],
+      "rc_year": null
+    },
+    {
+      "player_id": "676454",
+      "player_name": "Brendan Cellucci",
+      "team": "SF",
+      "current_season": null,
+      "career": null,
+      "checklist_years": [],
       "rc_year": null
     },
     {
@@ -7406,26 +7854,6 @@
         }
       ],
       "rc_year": null
-    },
-    {
-      "player_id": "693313",
-      "player_name": "Carson Seymour",
-      "team": "SF",
-      "current_season": null,
-      "career": null,
-      "checklist_years": [
-        {
-          "year": 2026,
-          "label": "2026 (RC)",
-          "is_rc_year": true
-        },
-        {
-          "year": 2021,
-          "label": "2021",
-          "is_rc_year": false
-        }
-      ],
-      "rc_year": 2026
     },
     {
       "player_id": "687931",
@@ -8180,6 +8608,103 @@
       "rc_year": 2024
     },
     {
+      "player_id": "445276",
+      "player_name": "Kenley Jansen",
+      "team": "SF",
+      "current_season": {
+        "season": 2026,
+        "summary": "Kenley Jansen is having a season highlighted by 0 home runs, ..000 batting average, and  WAR.",
+        "stat_card": {
+          "WAR": "",
+          "AB": "0",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..000",
+          "SLG": "..000",
+          "OPS": "..000",
+          "OPS+": ""
+        }
+      },
+      "career": {
+        "summary": "Kenley Jansen has produced  career WAR with 0 home runs, 3 hits, and a ..333 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "3",
+          "HR": "0",
+          "BA": "..333",
+          "R": "1",
+          "RBI": "1",
+          "SB": "0",
+          "OBP": "..400",
+          "SLG": "..444",
+          "OPS": "..844",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        },
+        {
+          "year": 2018,
+          "label": "2018",
+          "is_rc_year": false
+        },
+        {
+          "year": 2017,
+          "label": "2017",
+          "is_rc_year": false
+        },
+        {
+          "year": 2016,
+          "label": "2016",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": null
+    },
+    {
       "player_id": "694738",
       "player_name": "Landen Roupp",
       "team": "SF",
@@ -8915,7 +9440,7 @@
       "team": "STL",
       "current_season": {
         "season": 2026,
-        "summary": "Alec Burleson is currently 9th in hits and 1st in RBI this season.",
+        "summary": "Alec Burleson is currently 10th in hits and 1st in RBI this season.",
         "stat_card": {
           "WAR": "",
           "AB": "605",
@@ -9174,53 +9699,6 @@
       "rc_year": null
     },
     {
-      "player_id": "693409",
-      "player_name": "César Prieto",
-      "team": "STL",
-      "current_season": {
-        "season": 2026,
-        "summary": "César Prieto is having a season highlighted by 0 home runs, ..079 batting average, and  WAR.",
-        "stat_card": {
-          "WAR": "",
-          "AB": "38",
-          "H": "3",
-          "HR": "0",
-          "BA": "..079",
-          "R": "2",
-          "RBI": "0",
-          "SB": "1",
-          "OBP": "..103",
-          "SLG": "..132",
-          "OPS": "..235",
-          "OPS+": ""
-        }
-      },
-      "career": {
-        "summary": "César Prieto has produced  career WAR with 0 home runs, 4 hits, and a ..091 batting average.",
-        "stat_card": {
-          "WAR": "",
-          "H": "4",
-          "HR": "0",
-          "BA": "..091",
-          "R": "2",
-          "RBI": "0",
-          "SB": "1",
-          "OBP": "..111",
-          "SLG": "..136",
-          "OPS": "..247",
-          "OPS+": ""
-        }
-      },
-      "checklist_years": [
-        {
-          "year": 2026,
-          "label": "2026 (RC)",
-          "is_rc_year": true
-        }
-      ],
-      "rc_year": 2026
-    },
-    {
       "player_id": "687309",
       "player_name": "Cooper Hjerpe",
       "team": "STL",
@@ -9418,6 +9896,76 @@
         }
       ],
       "rc_year": 2025
+    },
+    {
+      "player_id": "656288",
+      "player_name": "Griffin Canning",
+      "team": "STL",
+      "current_season": null,
+      "career": {
+        "summary": "Griffin Canning has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..000",
+          "SLG": "..000",
+          "OPS": "..000",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        },
+        {
+          "year": 2018,
+          "label": "2018",
+          "is_rc_year": false
+        },
+        {
+          "year": 2017,
+          "label": "2017",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": null
     },
     {
       "player_id": "684516",
@@ -9643,7 +10191,7 @@
       "team": "STL",
       "current_season": {
         "season": 2026,
-        "summary": "Jordan Walker is currently 16th in hits, 7th in RBI, and 15th in runs this season.",
+        "summary": "Jordan Walker is currently 17th in hits, 7th in RBI, and 15th in runs this season.",
         "stat_card": {
           "WAR": "",
           "AB": "609",
@@ -10819,7 +11367,7 @@
       "team": "TB",
       "current_season": {
         "season": 2026,
-        "summary": "Chandler Simpson is currently 5th in hits, 13th in batting average, and 2nd in stolen bases this season.",
+        "summary": "Chandler Simpson is currently 6th in hits, 13th in batting average, and 2nd in stolen bases this season.",
         "stat_card": {
           "WAR": "",
           "AB": "571",
@@ -11268,6 +11816,56 @@
       "rc_year": null
     },
     {
+      "player_id": "605488",
+      "player_name": "Jeffrey Springs",
+      "team": "TB",
+      "current_season": null,
+      "career": {
+        "summary": "Jeffrey Springs has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..000",
+          "SLG": "..000",
+          "OPS": "..000",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": null
+    },
+    {
       "player_id": "671212",
       "player_name": "Joe Boyle",
       "team": "TB",
@@ -11427,7 +12025,7 @@
       "team": "TB",
       "current_season": {
         "season": 2026,
-        "summary": "Junior Caminero is currently 4th in home runs, 8th in hits, and 20th in OPS this season.",
+        "summary": "Junior Caminero is currently 4th in home runs, 9th in hits, and 18th in OPS this season.",
         "stat_card": {
           "WAR": "",
           "AB": "616",
@@ -11494,7 +12092,7 @@
       "team": "TB",
       "current_season": {
         "season": 2026,
-        "summary": "Kenny Piper is currently 10th in OPS this season.",
+        "summary": "Kenny Piper is currently 8th in OPS this season.",
         "stat_card": {
           "WAR": "",
           "AB": "9",
@@ -11669,6 +12267,71 @@
         }
       ],
       "rc_year": 2023
+    },
+    {
+      "player_id": "571510",
+      "player_name": "Matthew Boyd",
+      "team": "TB",
+      "current_season": null,
+      "career": {
+        "summary": "Matthew Boyd has produced  career WAR with 0 home runs, 3 hits, and a ..300 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "3",
+          "HR": "0",
+          "BA": "..300",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..364",
+          "SLG": "..300",
+          "OPS": "..664",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        },
+        {
+          "year": 2018,
+          "label": "2018",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": null
     },
     {
       "player_id": "680700",
@@ -12253,7 +12916,7 @@
       "team": "TB",
       "current_season": {
         "season": 2026,
-        "summary": "Yandy Díaz is currently 3rd in hits this season.",
+        "summary": "Yandy Díaz is currently 4th in hits this season.",
         "stat_card": {
           "WAR": "",
           "AB": "614",
@@ -14025,6 +14688,41 @@
       "rc_year": 2024
     },
     {
+      "player_id": "684007",
+      "player_name": "Shota Imanaga",
+      "team": "TEX",
+      "current_season": null,
+      "career": null,
+      "checklist_years": [
+        {
+          "year": 2024,
+          "label": "2024 (RC)",
+          "is_rc_year": true
+        },
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": 2024
+    },
+    {
       "player_id": "692437",
       "player_name": "Winston Santos",
       "team": "TEX",
@@ -14535,15 +15233,6 @@
       "rc_year": 2025
     },
     {
-      "player_id": "676454",
-      "player_name": "Brendan Cellucci",
-      "team": "TOR",
-      "current_season": null,
-      "career": null,
-      "checklist_years": [],
-      "rc_year": null
-    },
-    {
       "player_id": "663893",
       "player_name": "Brendon Little",
       "team": "TOR",
@@ -14569,7 +15258,7 @@
       "team": "TOR",
       "current_season": {
         "season": 2026,
-        "summary": "Brett Bateman is currently 8th in batting average this season.",
+        "summary": "Brett Bateman is currently 7th in batting average this season.",
         "stat_card": {
           "WAR": "",
           "AB": "158",
@@ -14609,6 +15298,26 @@
         }
       ],
       "rc_year": null
+    },
+    {
+      "player_id": "693313",
+      "player_name": "Carson Seymour",
+      "team": "TOR",
+      "current_season": null,
+      "career": null,
+      "checklist_years": [
+        {
+          "year": 2026,
+          "label": "2026 (RC)",
+          "is_rc_year": true
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": 2026
     },
     {
       "player_id": "689149",
@@ -14672,31 +15381,6 @@
         {
           "year": 2025,
           "label": "2025",
-          "is_rc_year": false
-        }
-      ],
-      "rc_year": null
-    },
-    {
-      "player_id": "686551",
-      "player_name": "Christian Cairo",
-      "team": "TOR",
-      "current_season": null,
-      "career": null,
-      "checklist_years": [
-        {
-          "year": 2019,
-          "label": "2019",
-          "is_rc_year": false
-        },
-        {
-          "year": 2018,
-          "label": "2018",
-          "is_rc_year": false
-        },
-        {
-          "year": 2017,
-          "label": "2017",
           "is_rc_year": false
         }
       ],
@@ -15016,7 +15700,7 @@
       "team": "TOR",
       "current_season": {
         "season": 2026,
-        "summary": "Jonatan Clase is currently 12th in OPS this season.",
+        "summary": "Jonatan Clase is currently 10th in OPS this season.",
         "stat_card": {
           "WAR": "",
           "AB": "22",
@@ -15532,47 +16216,6 @@
           "is_rc_year": false
         }
       ],
-      "rc_year": null
-    },
-    {
-      "player_id": "676566",
-      "player_name": "Shawn Ross",
-      "team": "TOR",
-      "current_season": {
-        "season": 2026,
-        "summary": "Shawn Ross is currently 6th in OPS this season.",
-        "stat_card": {
-          "WAR": "",
-          "AB": "5",
-          "H": "1",
-          "HR": "1",
-          "BA": "..200",
-          "R": "1",
-          "RBI": "2",
-          "SB": "0",
-          "OBP": "..200",
-          "SLG": "..800",
-          "OPS": "1.000",
-          "OPS+": ""
-        }
-      },
-      "career": {
-        "summary": "Shawn Ross has produced  career WAR with 1 home runs, 1 hits, and a ..200 batting average.",
-        "stat_card": {
-          "WAR": "",
-          "H": "1",
-          "HR": "1",
-          "BA": "..200",
-          "R": "1",
-          "RBI": "2",
-          "SB": "0",
-          "OBP": "..200",
-          "SLG": "..800",
-          "OPS": "1.000",
-          "OPS+": ""
-        }
-      },
-      "checklist_years": [],
       "rc_year": null
     },
     {
@@ -16399,6 +17042,83 @@
       "rc_year": 2021
     },
     {
+      "player_id": "624641",
+      "player_name": "Edmundo Sosa",
+      "team": "MIN",
+      "current_season": {
+        "season": 2026,
+        "summary": "Edmundo Sosa is having a season highlighted by 9 home runs, ..247 batting average, and  WAR.",
+        "stat_card": {
+          "WAR": "",
+          "AB": "231",
+          "H": "57",
+          "HR": "9",
+          "BA": "..247",
+          "R": "31",
+          "RBI": "44",
+          "SB": "4",
+          "OBP": "..283",
+          "SLG": "..429",
+          "OPS": "..712",
+          "OPS+": ""
+        }
+      },
+      "career": {
+        "summary": "Edmundo Sosa has produced  career WAR with 45 home runs, 378 hits, and a ..256 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "378",
+          "HR": "45",
+          "BA": "..256",
+          "R": "202",
+          "RBI": "192",
+          "SB": "27",
+          "OBP": "..306",
+          "SLG": "..417",
+          "OPS": "..723",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": null
+    },
+    {
       "player_id": "691181",
       "player_name": "Emmanuel Rodriguez",
       "team": "MIN",
@@ -16531,21 +17251,6 @@
         }
       ],
       "rc_year": null
-    },
-    {
-      "player_id": "670183",
-      "player_name": "Garrett Acton",
-      "team": "MIN",
-      "current_season": null,
-      "career": null,
-      "checklist_years": [
-        {
-          "year": 2023,
-          "label": "2023 (RC)",
-          "is_rc_year": true
-        }
-      ],
-      "rc_year": 2023
     },
     {
       "player_id": "694230",
@@ -17123,6 +17828,36 @@
       "rc_year": null
     },
     {
+      "player_id": "680837",
+      "player_name": "Ryan Fitzgerald",
+      "team": "MIN",
+      "current_season": null,
+      "career": {
+        "summary": "Ryan Fitzgerald has produced  career WAR with 4 home runs, 9 hits, and a ..196 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "9",
+          "HR": "4",
+          "BA": "..196",
+          "R": "10",
+          "RBI": "9",
+          "SB": "1",
+          "OBP": "..302",
+          "SLG": "..457",
+          "OPS": "..759",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2025,
+          "label": "2025 (RC)",
+          "is_rc_year": true
+        }
+      ],
+      "rc_year": 2025
+    },
+    {
       "player_id": "680777",
       "player_name": "Ryan Jeffers",
       "team": "MIN",
@@ -17339,6 +18074,30 @@
           "is_rc_year": false
         }
       ],
+      "rc_year": null
+    },
+    {
+      "player_id": "595345",
+      "player_name": "Steven Okert",
+      "team": "MIN",
+      "current_season": null,
+      "career": {
+        "summary": "Steven Okert has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..000",
+          "SLG": "..000",
+          "OPS": "..000",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [],
       "rc_year": null
     },
     {
@@ -18321,6 +19080,98 @@
       "rc_year": null
     },
     {
+      "player_id": "662139",
+      "player_name": "Daulton Varsho",
+      "team": "PHI",
+      "current_season": {
+        "season": 2026,
+        "summary": "Daulton Varsho is having a season highlighted by 12 home runs, ..221 batting average, and  WAR.",
+        "stat_card": {
+          "WAR": "",
+          "AB": "484",
+          "H": "107",
+          "HR": "12",
+          "BA": "..221",
+          "R": "51",
+          "RBI": "40",
+          "SB": "12",
+          "OBP": "..281",
+          "SLG": "..355",
+          "OPS": "..636",
+          "OPS+": ""
+        }
+      },
+      "career": {
+        "summary": "Daulton Varsho has produced  career WAR with 111 home runs, 594 hits, and a ..226 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "594",
+          "HR": "111",
+          "BA": "..226",
+          "R": "368",
+          "RBI": "335",
+          "SB": "65",
+          "OBP": "..293",
+          "SLG": "..416",
+          "OPS": "..709",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2021,
+          "label": "2021 (RC)",
+          "is_rc_year": true
+        },
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        },
+        {
+          "year": 2018,
+          "label": "2018",
+          "is_rc_year": false
+        },
+        {
+          "year": 2017,
+          "label": "2017",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": 2021
+    },
+    {
       "player_id": "656537",
       "player_name": "Derek Hill",
       "team": "PHI",
@@ -18475,6 +19326,103 @@
         }
       ],
       "rc_year": null
+    },
+    {
+      "player_id": "650402",
+      "player_name": "Gleyber Torres",
+      "team": "PHI",
+      "current_season": {
+        "season": 2026,
+        "summary": "Gleyber Torres is having a season highlighted by 8 home runs, ..260 batting average, and  WAR.",
+        "stat_card": {
+          "WAR": "",
+          "AB": "358",
+          "H": "93",
+          "HR": "8",
+          "BA": "..260",
+          "R": "57",
+          "RBI": "38",
+          "SB": "0",
+          "OBP": "..364",
+          "SLG": "..363",
+          "OPS": "..727",
+          "OPS+": ""
+        }
+      },
+      "career": {
+        "summary": "Gleyber Torres has produced  career WAR with 162 home runs, 1099 hits, and a ..263 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "1099",
+          "HR": "162",
+          "BA": "..263",
+          "R": "596",
+          "RBI": "553",
+          "SB": "57",
+          "OBP": "..340",
+          "SLG": "..427",
+          "OPS": "..767",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2018,
+          "label": "2018 (RC)",
+          "is_rc_year": true
+        },
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        },
+        {
+          "year": 2017,
+          "label": "2017",
+          "is_rc_year": false
+        },
+        {
+          "year": 2016,
+          "label": "2016",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": 2018
     },
     {
       "player_id": "680880",
@@ -19000,7 +19948,7 @@
       "team": "PHI",
       "current_season": {
         "season": 2026,
-        "summary": "Kyle Schwarber is currently 1st in home runs, 11th in RBI, and 19th in runs this season.",
+        "summary": "Kyle Schwarber is currently 1st in home runs, 11th in RBI, and 20th in runs this season.",
         "stat_card": {
           "WAR": "",
           "AB": "581",
@@ -19262,6 +20210,68 @@
         {
           "year": 2025,
           "label": "2025",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": null
+    },
+    {
+      "player_id": "657656",
+      "player_name": "Ramón Laureano",
+      "team": "PHI",
+      "current_season": {
+        "season": 2026,
+        "summary": "Ramón Laureano is having a season highlighted by 7 home runs, ..203 batting average, and  WAR.",
+        "stat_card": {
+          "WAR": "",
+          "AB": "182",
+          "H": "37",
+          "HR": "7",
+          "BA": "..203",
+          "R": "23",
+          "RBI": "21",
+          "SB": "7",
+          "OBP": "..286",
+          "SLG": "..374",
+          "OPS": "..660",
+          "OPS+": ""
+        }
+      },
+      "career": {
+        "summary": "Ramón Laureano has produced  career WAR with 113 home runs, 682 hits, and a ..250 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "682",
+          "HR": "113",
+          "BA": "..250",
+          "R": "401",
+          "RBI": "349",
+          "SB": "79",
+          "OBP": "..320",
+          "SLG": "..440",
+          "OPS": "..760",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
           "is_rc_year": false
         }
       ],
@@ -20387,6 +21397,63 @@
       "rc_year": 2022
     },
     {
+      "player_id": "677588",
+      "player_name": "José Tena",
+      "team": "ATL",
+      "current_season": {
+        "season": 2026,
+        "summary": "José Tena is having a season highlighted by 7 home runs, ..222 batting average, and  WAR.",
+        "stat_card": {
+          "WAR": "",
+          "AB": "257",
+          "H": "57",
+          "HR": "7",
+          "BA": "..222",
+          "R": "36",
+          "RBI": "25",
+          "SB": "6",
+          "OBP": "..302",
+          "SLG": "..370",
+          "OPS": "..672",
+          "OPS+": ""
+        }
+      },
+      "career": {
+        "summary": "José Tena has produced  career WAR with 10 home runs, 144 hits, and a ..240 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "144",
+          "HR": "10",
+          "BA": "..240",
+          "R": "71",
+          "RBI": "59",
+          "SB": "15",
+          "OBP": "..303",
+          "SLG": "..358",
+          "OPS": "..661",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2024,
+          "label": "2024 (RC)",
+          "is_rc_year": true
+        },
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": 2024
+    },
+    {
       "player_id": "595777",
       "player_name": "Jurickson Profar",
       "team": "ATL",
@@ -20631,7 +21698,7 @@
       "team": "ATL",
       "current_season": {
         "season": 2026,
-        "summary": "Michael Harris II is currently 7th in hits this season.",
+        "summary": "Michael Harris II is currently 8th in hits this season.",
         "stat_card": {
           "WAR": "",
           "AB": "591",
@@ -21106,21 +22173,6 @@
         }
       ],
       "rc_year": 2022
-    },
-    {
-      "player_id": "691548",
-      "player_name": "Rolddy Muñoz",
-      "team": "ATL",
-      "current_season": null,
-      "career": null,
-      "checklist_years": [
-        {
-          "year": 2026,
-          "label": "2026 (RC)",
-          "is_rc_year": true
-        }
-      ],
-      "rc_year": 2026
     },
     {
       "player_id": "660670",
@@ -23541,15 +24593,6 @@
       "rc_year": 2022
     },
     {
-      "player_id": "684049",
-      "player_name": "Brandan Bidois",
-      "team": "MIA",
-      "current_season": null,
-      "career": null,
-      "checklist_years": [],
-      "rc_year": null
-    },
-    {
       "player_id": "681449",
       "player_name": "Brandon White",
       "team": "MIA",
@@ -24007,6 +25050,78 @@
         }
       ],
       "rc_year": 2026
+    },
+    {
+      "player_id": "545121",
+      "player_name": "Ildemaro Vargas",
+      "team": "MIA",
+      "current_season": {
+        "season": 2026,
+        "summary": "Ildemaro Vargas is having a season highlighted by 9 home runs, ..254 batting average, and  WAR.",
+        "stat_card": {
+          "WAR": "",
+          "AB": "453",
+          "H": "115",
+          "HR": "9",
+          "BA": "..254",
+          "R": "62",
+          "RBI": "67",
+          "SB": "3",
+          "OBP": "..298",
+          "SLG": "..377",
+          "OPS": "..675",
+          "OPS+": ""
+        }
+      },
+      "career": {
+        "summary": "Ildemaro Vargas has produced  career WAR with 29 home runs, 418 hits, and a ..250 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "418",
+          "HR": "29",
+          "BA": "..250",
+          "R": "190",
+          "RBI": "212",
+          "SB": "19",
+          "OBP": "..292",
+          "SLG": "..362",
+          "OPS": "..654",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2018,
+          "label": "2018 (RC)",
+          "is_rc_year": true
+        },
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": 2018
     },
     {
       "player_id": "689476",
@@ -24633,6 +25748,98 @@
         }
       ],
       "rc_year": 2026
+    },
+    {
+      "player_id": "545341",
+      "player_name": "Randal Grichuk",
+      "team": "MIA",
+      "current_season": {
+        "season": 2026,
+        "summary": "Randal Grichuk is currently 19th in OPS this season.",
+        "stat_card": {
+          "WAR": "",
+          "AB": "265",
+          "H": "76",
+          "HR": "15",
+          "BA": "..287",
+          "R": "41",
+          "RBI": "46",
+          "SB": "0",
+          "OBP": "..314",
+          "SLG": "..566",
+          "OPS": "..880",
+          "OPS+": ""
+        }
+      },
+      "career": {
+        "summary": "Randal Grichuk has produced  career WAR with 227 home runs, 1202 hits, and a ..253 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "1202",
+          "HR": "227",
+          "BA": "..253",
+          "R": "652",
+          "RBI": "675",
+          "SB": "27",
+          "OBP": "..299",
+          "SLG": "..470",
+          "OPS": "..769",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        },
+        {
+          "year": 2018,
+          "label": "2018",
+          "is_rc_year": false
+        },
+        {
+          "year": 2017,
+          "label": "2017",
+          "is_rc_year": false
+        },
+        {
+          "year": 2016,
+          "label": "2016",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": null
     },
     {
       "player_id": "702281",
@@ -25333,7 +26540,7 @@
       "team": "NYY",
       "current_season": {
         "season": 2026,
-        "summary": "Ben Rice is currently 6th in home runs, 15th in OPS, and 11th in RBI this season.",
+        "summary": "Ben Rice is currently 6th in home runs, 13th in OPS, and 11th in RBI this season.",
         "stat_card": {
           "WAR": "",
           "AB": "573",
@@ -25383,15 +26590,6 @@
         }
       ],
       "rc_year": 2025
-    },
-    {
-      "player_id": "690440",
-      "player_name": "Bradley Hanner",
-      "team": "NYY",
-      "current_season": null,
-      "career": null,
-      "checklist_years": [],
-      "rc_year": null
     },
     {
       "player_id": "694341",
@@ -26329,68 +27527,6 @@
       "rc_year": null
     },
     {
-      "player_id": "676609",
-      "player_name": "José Caballero",
-      "team": "NYY",
-      "current_season": {
-        "season": 2026,
-        "summary": "José Caballero is currently 8th in stolen bases this season.",
-        "stat_card": {
-          "WAR": "",
-          "AB": "411",
-          "H": "95",
-          "HR": "14",
-          "BA": "..231",
-          "R": "50",
-          "RBI": "51",
-          "SB": "34",
-          "OBP": "..290",
-          "SLG": "..365",
-          "OPS": "..655",
-          "OPS+": ""
-        }
-      },
-      "career": {
-        "summary": "José Caballero has produced  career WAR with 32 home runs, 320 hits, and a ..229 batting average.",
-        "stat_card": {
-          "WAR": "",
-          "H": "320",
-          "HR": "32",
-          "BA": "..229",
-          "R": "192",
-          "RBI": "157",
-          "SB": "153",
-          "OBP": "..309",
-          "SLG": "..348",
-          "OPS": "..657",
-          "OPS+": ""
-        }
-      },
-      "checklist_years": [
-        {
-          "year": 2023,
-          "label": "2023 (RC)",
-          "is_rc_year": true
-        },
-        {
-          "year": 2026,
-          "label": "2026",
-          "is_rc_year": false
-        },
-        {
-          "year": 2025,
-          "label": "2025",
-          "is_rc_year": false
-        },
-        {
-          "year": 2024,
-          "label": "2024",
-          "is_rc_year": false
-        }
-      ],
-      "rc_year": 2023
-    },
-    {
       "player_id": "665645",
       "player_name": "Kervin Castro",
       "team": "NYY",
@@ -26435,6 +27571,93 @@
         {
           "year": 2023,
           "label": "2023",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": null
+    },
+    {
+      "player_id": "650333",
+      "player_name": "Luis Arraez",
+      "team": "NYY",
+      "current_season": {
+        "season": 2026,
+        "summary": "Luis Arraez is currently 2nd in hits and 12th in batting average this season.",
+        "stat_card": {
+          "WAR": "",
+          "AB": "596",
+          "H": "185",
+          "HR": "6",
+          "BA": "..310",
+          "R": "67",
+          "RBI": "64",
+          "SB": "10",
+          "OBP": "..345",
+          "SLG": "..419",
+          "OPS": "..764",
+          "OPS+": ""
+        }
+      },
+      "career": {
+        "summary": "Luis Arraez has produced  career WAR with 42 home runs, 1213 hits, and a ..316 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "1213",
+          "HR": "42",
+          "BA": "..316",
+          "R": "503",
+          "RBI": "372",
+          "SB": "41",
+          "OBP": "..360",
+          "SLG": "..414",
+          "OPS": "..774",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        },
+        {
+          "year": 2017,
+          "label": "2017",
           "is_rc_year": false
         }
       ],
@@ -26698,6 +27921,118 @@
         }
       ],
       "rc_year": 2024
+    },
+    {
+      "player_id": "621074",
+      "player_name": "Michael Rucker",
+      "team": "NYY",
+      "current_season": null,
+      "career": {
+        "summary": "Michael Rucker has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..000",
+          "SLG": "..000",
+          "OPS": "..000",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2017,
+          "label": "2017",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": null
+    },
+    {
+      "player_id": "621112",
+      "player_name": "Paul Blackburn",
+      "team": "NYY",
+      "current_season": {
+        "season": 2026,
+        "summary": "Paul Blackburn is having a season highlighted by 0 home runs, ..000 batting average, and  WAR.",
+        "stat_card": {
+          "WAR": "",
+          "AB": "0",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..000",
+          "SLG": "..000",
+          "OPS": "..000",
+          "OPS+": ""
+        }
+      },
+      "career": {
+        "summary": "Paul Blackburn has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..000",
+          "SLG": "..000",
+          "OPS": "..000",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2018,
+          "label": "2018 (RC)",
+          "is_rc_year": true
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": 2018
     },
     {
       "player_id": "691769",
@@ -28183,15 +29518,6 @@
       "rc_year": 2023
     },
     {
-      "player_id": "668831",
-      "player_name": "Garrett Stallings",
-      "team": "MIL",
-      "current_season": null,
-      "career": null,
-      "checklist_years": [],
-      "rc_year": null
-    },
-    {
       "player_id": "681982",
       "player_name": "Grant Anderson",
       "team": "MIL",
@@ -28650,6 +29976,61 @@
       "rc_year": null
     },
     {
+      "player_id": "647336",
+      "player_name": "Michael Soroka",
+      "team": "MIL",
+      "current_season": null,
+      "career": {
+        "summary": "Michael Soroka has produced  career WAR with 0 home runs, 5 hits, and a ..083 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "5",
+          "HR": "0",
+          "BA": "..083",
+          "R": "2",
+          "RBI": "3",
+          "SB": "0",
+          "OBP": "..141",
+          "SLG": "..083",
+          "OPS": "..224",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2018,
+          "label": "2018 (RC)",
+          "is_rc_year": true
+        },
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        },
+        {
+          "year": 2016,
+          "label": "2016",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": 2018
+    },
+    {
       "player_id": "682990",
       "player_name": "Quinn Priester",
       "team": "MIL",
@@ -29049,26 +30430,6 @@
       "rc_year": null
     },
     {
-      "player_id": "695049",
-      "player_name": "Brett Kerry",
-      "team": "LAA",
-      "current_season": null,
-      "career": null,
-      "checklist_years": [
-        {
-          "year": 2022,
-          "label": "2022",
-          "is_rc_year": false
-        },
-        {
-          "year": 2021,
-          "label": "2021",
-          "is_rc_year": false
-        }
-      ],
-      "rc_year": null
-    },
-    {
       "player_id": "669326",
       "player_name": "Bryce Teodosio",
       "team": "LAA",
@@ -29355,7 +30716,7 @@
       "team": "LAA",
       "current_season": {
         "season": 2026,
-        "summary": "Gustavo Campero is currently 5th in batting average this season.",
+        "summary": "Gustavo Campero is currently 4th in batting average this season.",
         "stat_card": {
           "WAR": "",
           "AB": "11",
@@ -29668,7 +31029,7 @@
       "team": "LAA",
       "current_season": {
         "season": 2026,
-        "summary": "Logan Porter is currently 6th in OPS this season.",
+        "summary": "Logan Porter is currently 5th in OPS this season.",
         "stat_card": {
           "WAR": "",
           "AB": "4",
@@ -31251,7 +32612,7 @@
       "team": "AZ",
       "current_season": {
         "season": 2026,
-        "summary": "Gabriel Moreno is currently 12th in batting average this season.",
+        "summary": "Gabriel Moreno is currently 11th in batting average this season.",
         "stat_card": {
           "WAR": "",
           "AB": "473",
@@ -32431,68 +33792,6 @@
       "rc_year": null
     },
     {
-      "player_id": "682988",
-      "player_name": "Tyler Locklear",
-      "team": "AZ",
-      "current_season": {
-        "season": 2026,
-        "summary": "Tyler Locklear is having a season highlighted by 1 home runs, ..278 batting average, and  WAR.",
-        "stat_card": {
-          "WAR": "",
-          "AB": "36",
-          "H": "10",
-          "HR": "1",
-          "BA": "..278",
-          "R": "8",
-          "RBI": "6",
-          "SB": "1",
-          "OBP": "..357",
-          "SLG": "..444",
-          "OPS": "..801",
-          "OPS+": ""
-        }
-      },
-      "career": {
-        "summary": "Tyler Locklear has produced  career WAR with 6 home runs, 35 hits, and a ..190 batting average.",
-        "stat_card": {
-          "WAR": "",
-          "H": "35",
-          "HR": "6",
-          "BA": "..190",
-          "R": "22",
-          "RBI": "15",
-          "SB": "5",
-          "OBP": "..275",
-          "SLG": "..310",
-          "OPS": "..585",
-          "OPS+": ""
-        }
-      },
-      "checklist_years": [
-        {
-          "year": 2025,
-          "label": "2025 (RC)",
-          "is_rc_year": true
-        },
-        {
-          "year": 2026,
-          "label": "2026",
-          "is_rc_year": false
-        },
-        {
-          "year": 2023,
-          "label": "2023",
-          "is_rc_year": false
-        },
-        {
-          "year": 2022,
-          "label": "2022",
-          "is_rc_year": false
-        }
-      ],
-      "rc_year": 2025
-    },
-    {
       "player_id": "800286",
       "player_name": "Wellington Aracena",
       "team": "AZ",
@@ -32623,21 +33922,6 @@
         }
       ],
       "rc_year": 2024
-    },
-    {
-      "player_id": "804556",
-      "player_name": "Braden Nett",
-      "team": "BAL",
-      "current_season": null,
-      "career": null,
-      "checklist_years": [
-        {
-          "year": 2026,
-          "label": "2026",
-          "is_rc_year": false
-        }
-      ],
-      "rc_year": null
     },
     {
       "player_id": "687064",
@@ -33753,7 +35037,7 @@
       "team": "BAL",
       "current_season": {
         "season": 2026,
-        "summary": "Pete Alonso is currently 3rd in home runs, 19th in hits, and 18th in OPS this season.",
+        "summary": "Pete Alonso is currently 3rd in home runs, 20th in hits, and 16th in OPS this season.",
         "stat_card": {
           "WAR": "",
           "AB": "602",
@@ -34264,6 +35548,88 @@
         }
       ],
       "rc_year": 2023
+    },
+    {
+      "player_id": "650644",
+      "player_name": "Aaron Civale",
+      "team": "BOS",
+      "current_season": {
+        "season": 2026,
+        "summary": "Aaron Civale is having a season highlighted by 0 home runs, ..000 batting average, and  WAR.",
+        "stat_card": {
+          "WAR": "",
+          "AB": "0",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..000",
+          "SLG": "..000",
+          "OPS": "..000",
+          "OPS+": ""
+        }
+      },
+      "career": {
+        "summary": "Aaron Civale has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..250",
+          "SLG": "..000",
+          "OPS": "..250",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": null
     },
     {
       "player_id": "668939",
@@ -35263,88 +36629,6 @@
       "rc_year": 2026
     },
     {
-      "player_id": "680776",
-      "player_name": "Jarren Duran",
-      "team": "BOS",
-      "current_season": {
-        "season": 2026,
-        "summary": "Jarren Duran is having a season highlighted by 20 home runs, ..207 batting average, and  WAR.",
-        "stat_card": {
-          "WAR": "",
-          "AB": "551",
-          "H": "114",
-          "HR": "20",
-          "BA": "..207",
-          "R": "66",
-          "RBI": "69",
-          "SB": "21",
-          "OBP": "..266",
-          "SLG": "..361",
-          "OPS": "..627",
-          "OPS+": ""
-        }
-      },
-      "career": {
-        "summary": "Jarren Duran has produced  career WAR with 70 home runs, 630 hits, and a ..254 batting average.",
-        "stat_card": {
-          "WAR": "",
-          "H": "630",
-          "HR": "70",
-          "BA": "..254",
-          "R": "349",
-          "RBI": "295",
-          "SB": "112",
-          "OBP": "..314",
-          "SLG": "..432",
-          "OPS": "..746",
-          "OPS+": ""
-        }
-      },
-      "checklist_years": [
-        {
-          "year": 2022,
-          "label": "2022 (RC)",
-          "is_rc_year": true
-        },
-        {
-          "year": 2026,
-          "label": "2026",
-          "is_rc_year": false
-        },
-        {
-          "year": 2025,
-          "label": "2025",
-          "is_rc_year": false
-        },
-        {
-          "year": 2024,
-          "label": "2024",
-          "is_rc_year": false
-        },
-        {
-          "year": 2023,
-          "label": "2023",
-          "is_rc_year": false
-        },
-        {
-          "year": 2021,
-          "label": "2021",
-          "is_rc_year": false
-        },
-        {
-          "year": 2020,
-          "label": "2020",
-          "is_rc_year": false
-        },
-        {
-          "year": 2019,
-          "label": "2019",
-          "is_rc_year": false
-        }
-      ],
-      "rc_year": 2022
-    },
-    {
       "player_id": "699151",
       "player_name": "Jedixson Paez",
       "team": "BOS",
@@ -36227,7 +37511,7 @@
       "team": "BOS",
       "current_season": {
         "season": 2026,
-        "summary": "Willson Contreras is currently 13th in OPS this season.",
+        "summary": "Willson Contreras is currently 11th in OPS this season.",
         "stat_card": {
           "WAR": "",
           "AB": "448",
@@ -36395,7 +37679,7 @@
       "team": "CHC",
       "current_season": {
         "season": 2026,
-        "summary": "Alex Bregman is currently 19th in hits and 16th in RBI this season.",
+        "summary": "Alex Bregman is currently 20th in hits and 16th in RBI this season.",
         "stat_card": {
           "WAR": "",
           "AB": "608",
@@ -36986,6 +38270,31 @@
       "rc_year": null
     },
     {
+      "player_id": "808955",
+      "player_name": "Hiromi Itoh",
+      "team": "CHC",
+      "current_season": null,
+      "career": null,
+      "checklist_years": [
+        {
+          "year": 2021,
+          "label": "2021 (RC)",
+          "is_rc_year": true
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": 2021
+    },
+    {
       "player_id": "657097",
       "player_name": "Jacob Webb",
       "team": "CHC",
@@ -37365,58 +38674,6 @@
       "rc_year": 2025
     },
     {
-      "player_id": "681909",
-      "player_name": "Justin Dean",
-      "team": "CHC",
-      "current_season": {
-        "season": 2026,
-        "summary": "Justin Dean is currently 2nd in batting average and 2nd in OPS this season.",
-        "stat_card": {
-          "WAR": "",
-          "AB": "8",
-          "H": "3",
-          "HR": "0",
-          "BA": "..375",
-          "R": "3",
-          "RBI": "3",
-          "SB": "1",
-          "OBP": "..500",
-          "SLG": "..625",
-          "OPS": "1.125",
-          "OPS+": ""
-        }
-      },
-      "career": {
-        "summary": "Justin Dean has produced  career WAR with 0 home runs, 3 hits, and a ..300 batting average.",
-        "stat_card": {
-          "WAR": "",
-          "H": "3",
-          "HR": "0",
-          "BA": "..300",
-          "R": "3",
-          "RBI": "3",
-          "SB": "2",
-          "OBP": "..417",
-          "SLG": "..500",
-          "OPS": "..917",
-          "OPS+": ""
-        }
-      },
-      "checklist_years": [
-        {
-          "year": 2026,
-          "label": "2026 (RC)",
-          "is_rc_year": true
-        },
-        {
-          "year": 2019,
-          "label": "2019",
-          "is_rc_year": false
-        }
-      ],
-      "rc_year": 2026
-    },
-    {
       "player_id": "657006",
       "player_name": "Justin Steele",
       "team": "CHC",
@@ -37765,7 +39022,7 @@
       "team": "CHC",
       "current_season": {
         "season": 2026,
-        "summary": "Nico Hoerner is currently 15th in hits this season.",
+        "summary": "Nico Hoerner is currently 16th in hits this season.",
         "stat_card": {
           "WAR": "",
           "AB": "628",
@@ -37899,7 +39156,7 @@
       "team": "CHC",
       "current_season": {
         "season": 2026,
-        "summary": "Pete Crow-Armstrong is currently 1st in home runs, 5th in hits, and 9th in OPS this season.",
+        "summary": "Pete Crow-Armstrong is currently 1st in home runs, 6th in hits, and 7th in OPS this season.",
         "stat_card": {
           "WAR": "",
           "AB": "626",
@@ -38136,6 +39393,66 @@
         }
       ],
       "rc_year": 2025
+    },
+    {
+      "player_id": "642232",
+      "player_name": "Ryan Yarbrough",
+      "team": "CHC",
+      "current_season": null,
+      "career": {
+        "summary": "Ryan Yarbrough has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..000",
+          "SLG": "..000",
+          "OPS": "..000",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2018,
+          "label": "2018 (RC)",
+          "is_rc_year": true
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": 2018
     },
     {
       "player_id": "666171",
@@ -38631,12 +39948,33 @@
       "rc_year": 2025
     },
     {
-      "player_id": "686678",
-      "player_name": "Chase Solesky",
+      "player_id": "642121",
+      "player_name": "Cole Sulser",
       "team": "CIN",
       "current_season": null,
-      "career": null,
-      "checklist_years": [],
+      "career": {
+        "summary": "Cole Sulser has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..000",
+          "SLG": "..000",
+          "OPS": "..000",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        }
+      ],
       "rc_year": null
     },
     {
@@ -38809,7 +40147,7 @@
       "team": "CIN",
       "current_season": {
         "season": 2026,
-        "summary": "Elly De La Cruz is currently 16th in home runs, 13th in stolen bases, and 12th in runs this season.",
+        "summary": "Elly De La Cruz is currently 16th in home runs, 19th in OPS, and 13th in stolen bases this season.",
         "stat_card": {
           "WAR": "",
           "AB": "559",
@@ -38874,6 +40212,131 @@
         }
       ],
       "rc_year": 2024
+    },
+    {
+      "player_id": "660853",
+      "player_name": "Enyel De Los Santos",
+      "team": "CIN",
+      "current_season": null,
+      "career": {
+        "summary": "Enyel De Los Santos has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..000",
+          "SLG": "..000",
+          "OPS": "..000",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2019,
+          "label": "2019 (RC)",
+          "is_rc_year": true
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2018,
+          "label": "2018",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": 2019
+    },
+    {
+      "player_id": "593423",
+      "player_name": "Frankie Montas",
+      "team": "CIN",
+      "current_season": null,
+      "career": {
+        "summary": "Frankie Montas has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..091",
+          "SLG": "..000",
+          "OPS": "..091",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2016,
+          "label": "2016 (RC)",
+          "is_rc_year": true
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        },
+        {
+          "year": 2018,
+          "label": "2018",
+          "is_rc_year": false
+        },
+        {
+          "year": 2017,
+          "label": "2017",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": 2016
     },
     {
       "player_id": "668933",
@@ -39098,6 +40561,53 @@
         }
       ],
       "rc_year": 2023
+    },
+    {
+      "player_id": "623474",
+      "player_name": "Jimmy Herget",
+      "team": "CIN",
+      "current_season": {
+        "season": 2026,
+        "summary": "Jimmy Herget is having a season highlighted by 0 home runs, ..000 batting average, and  WAR.",
+        "stat_card": {
+          "WAR": "",
+          "AB": "0",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..000",
+          "SLG": "..000",
+          "OPS": "..000",
+          "OPS+": ""
+        }
+      },
+      "career": {
+        "summary": "Jimmy Herget has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..000",
+          "SLG": "..000",
+          "OPS": "..000",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": null
     },
     {
       "player_id": "683742",
@@ -39652,53 +41162,6 @@
       "rc_year": 2023
     },
     {
-      "player_id": "687606",
-      "player_name": "Paxton Schultz",
-      "team": "CIN",
-      "current_season": {
-        "season": 2026,
-        "summary": "Paxton Schultz is having a season highlighted by 0 home runs, ..000 batting average, and  WAR.",
-        "stat_card": {
-          "WAR": "",
-          "AB": "0",
-          "H": "0",
-          "HR": "0",
-          "BA": "..000",
-          "R": "0",
-          "RBI": "0",
-          "SB": "0",
-          "OBP": "..000",
-          "SLG": "..000",
-          "OPS": "..000",
-          "OPS+": ""
-        }
-      },
-      "career": {
-        "summary": "Paxton Schultz has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
-        "stat_card": {
-          "WAR": "",
-          "H": "0",
-          "HR": "0",
-          "BA": "..000",
-          "R": "0",
-          "RBI": "0",
-          "SB": "0",
-          "OBP": "..000",
-          "SLG": "..000",
-          "OPS": "..000",
-          "OPS+": ""
-        }
-      },
-      "checklist_years": [
-        {
-          "year": 2025,
-          "label": "2025 (RC)",
-          "is_rc_year": true
-        }
-      ],
-      "rc_year": 2025
-    },
-    {
       "player_id": "695076",
       "player_name": "Rhett Lowder",
       "team": "CIN",
@@ -39734,7 +41197,7 @@
       "team": "CIN",
       "current_season": {
         "season": 2026,
-        "summary": "Sal Stewart is currently 14th in home runs, 16th in hits, and 3rd in RBI this season.",
+        "summary": "Sal Stewart is currently 14th in home runs, 17th in hits, and 3rd in RBI this season.",
         "stat_card": {
           "WAR": "",
           "AB": "623",
@@ -42048,53 +43511,6 @@
       "rc_year": 2025
     },
     {
-      "player_id": "680604",
-      "player_name": "Blas Castaño",
-      "team": "COL",
-      "current_season": {
-        "season": 2026,
-        "summary": "Blas Castaño is having a season highlighted by 0 home runs, ..000 batting average, and  WAR.",
-        "stat_card": {
-          "WAR": "",
-          "AB": "0",
-          "H": "0",
-          "HR": "0",
-          "BA": "..000",
-          "R": "0",
-          "RBI": "0",
-          "SB": "0",
-          "OBP": "..000",
-          "SLG": "..000",
-          "OPS": "..000",
-          "OPS+": ""
-        }
-      },
-      "career": {
-        "summary": "Blas Castaño has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
-        "stat_card": {
-          "WAR": "",
-          "H": "0",
-          "HR": "0",
-          "BA": "..000",
-          "R": "0",
-          "RBI": "0",
-          "SB": "0",
-          "OBP": "..000",
-          "SLG": "..000",
-          "OPS": "..000",
-          "OPS+": ""
-        }
-      },
-      "checklist_years": [
-        {
-          "year": 2026,
-          "label": "2026",
-          "is_rc_year": false
-        }
-      ],
-      "rc_year": null
-    },
-    {
       "player_id": "690924",
       "player_name": "Braxton Fulford",
       "team": "COL",
@@ -42870,51 +44286,6 @@
       "rc_year": 2022
     },
     {
-      "player_id": "676105",
-      "player_name": "Jeff Criswell",
-      "team": "COL",
-      "current_season": null,
-      "career": {
-        "summary": "Jeff Criswell has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
-        "stat_card": {
-          "WAR": "",
-          "H": "0",
-          "HR": "0",
-          "BA": "..000",
-          "R": "0",
-          "RBI": "0",
-          "SB": "0",
-          "OBP": "..000",
-          "SLG": "..000",
-          "OPS": "..000",
-          "OPS+": ""
-        }
-      },
-      "checklist_years": [
-        {
-          "year": 2025,
-          "label": "2025 (RC)",
-          "is_rc_year": true
-        },
-        {
-          "year": 2021,
-          "label": "2021",
-          "is_rc_year": false
-        },
-        {
-          "year": 2020,
-          "label": "2020",
-          "is_rc_year": false
-        },
-        {
-          "year": 2019,
-          "label": "2019",
-          "is_rc_year": false
-        }
-      ],
-      "rc_year": 2025
-    },
-    {
       "player_id": "687597",
       "player_name": "Jordan Beck",
       "team": "COL",
@@ -43466,6 +44837,58 @@
       "rc_year": null
     },
     {
+      "player_id": "807747",
+      "player_name": "Rikuu Nishida",
+      "team": "COL",
+      "current_season": {
+        "season": 2026,
+        "summary": "Rikuu Nishida is having a season highlighted by 0 home runs, ..241 batting average, and  WAR.",
+        "stat_card": {
+          "WAR": "",
+          "AB": "29",
+          "H": "7",
+          "HR": "0",
+          "BA": "..241",
+          "R": "3",
+          "RBI": "2",
+          "SB": "0",
+          "OBP": "..241",
+          "SLG": "..241",
+          "OPS": "..482",
+          "OPS+": ""
+        }
+      },
+      "career": {
+        "summary": "Rikuu Nishida has produced  career WAR with 0 home runs, 7 hits, and a ..241 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "7",
+          "HR": "0",
+          "BA": "..241",
+          "R": "3",
+          "RBI": "2",
+          "SB": "0",
+          "OBP": "..241",
+          "SLG": "..241",
+          "OPS": "..482",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": null
+    },
+    {
       "player_id": "663372",
       "player_name": "Ryan Feltner",
       "team": "COL",
@@ -43640,7 +45063,7 @@
       "team": "COL",
       "current_season": {
         "season": 2026,
-        "summary": "TJ Rumfield is currently 16th in hits and 18th in batting average this season.",
+        "summary": "TJ Rumfield is currently 17th in hits and 18th in batting average this season.",
         "stat_card": {
           "WAR": "",
           "AB": "547",
@@ -44064,21 +45487,6 @@
       "rc_year": 2025
     },
     {
-      "player_id": "669724",
-      "player_name": "Brenan Hanifee",
-      "team": "DET",
-      "current_season": null,
-      "career": null,
-      "checklist_years": [
-        {
-          "year": 2024,
-          "label": "2024 (RC)",
-          "is_rc_year": true
-        }
-      ],
-      "rc_year": 2024
-    },
-    {
       "player_id": "814430",
       "player_name": "Brett Callahan",
       "team": "DET",
@@ -44298,7 +45706,7 @@
       "team": "DET",
       "current_season": {
         "season": 2026,
-        "summary": "Eduardo Valencia is currently 7th in batting average and 5th in OPS this season.",
+        "summary": "Eduardo Valencia is currently 6th in batting average and 4th in OPS this season.",
         "stat_card": {
           "WAR": "",
           "AB": "129",
@@ -44885,12 +46293,92 @@
       "rc_year": 2023
     },
     {
+      "player_id": "592332",
+      "player_name": "Kevin Gausman",
+      "team": "DET",
+      "current_season": null,
+      "career": {
+        "summary": "Kevin Gausman has produced  career WAR with 0 home runs, 12 hits, and a ..109 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "12",
+          "HR": "0",
+          "BA": "..109",
+          "R": "7",
+          "RBI": "4",
+          "SB": "0",
+          "OBP": "..161",
+          "SLG": "..109",
+          "OPS": "..270",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        },
+        {
+          "year": 2018,
+          "label": "2018",
+          "is_rc_year": false
+        },
+        {
+          "year": 2017,
+          "label": "2017",
+          "is_rc_year": false
+        },
+        {
+          "year": 2016,
+          "label": "2016",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": null
+    },
+    {
       "player_id": "805808",
       "player_name": "Kevin McGonigle",
       "team": "DET",
       "current_season": {
         "season": 2026,
-        "summary": "Kevin McGonigle is currently 10th in hits and 15th in runs this season.",
+        "summary": "Kevin McGonigle is currently 11th in hits and 15th in runs this season.",
         "stat_card": {
           "WAR": "",
           "AB": "605",
@@ -46362,6 +47850,15 @@
       "rc_year": null
     },
     {
+      "player_id": "668831",
+      "player_name": "Garrett Stallings",
+      "team": "HOU",
+      "current_season": null,
+      "career": null,
+      "checklist_years": [],
+      "rc_year": null
+    },
+    {
       "player_id": "669713",
       "player_name": "Hayden Wesneski",
       "team": "HOU",
@@ -46536,6 +48033,51 @@
       "career": null,
       "checklist_years": [],
       "rc_year": null
+    },
+    {
+      "player_id": "676105",
+      "player_name": "Jeff Criswell",
+      "team": "HOU",
+      "current_season": null,
+      "career": {
+        "summary": "Jeff Criswell has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..000",
+          "SLG": "..000",
+          "OPS": "..000",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2025,
+          "label": "2025 (RC)",
+          "is_rc_year": true
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": 2025
     },
     {
       "player_id": "665161",
@@ -47312,7 +48854,7 @@
       "team": "HOU",
       "current_season": {
         "season": 2026,
-        "summary": "Yordan Alvarez is currently 4th in home runs, 4th in hits, and 10th in batting average this season.",
+        "summary": "Yordan Alvarez is currently 4th in home runs, 5th in hits, and 9th in batting average this season.",
         "stat_card": {
           "WAR": "",
           "AB": "567",
@@ -47654,7 +49196,7 @@
       "team": "KC",
       "current_season": {
         "season": 2026,
-        "summary": "Bobby Witt Jr. is currently 3rd in stolen bases and 20th in runs this season.",
+        "summary": "Bobby Witt Jr. is currently 3rd in stolen bases this season.",
         "stat_card": {
           "WAR": "",
           "AB": "558",
@@ -48000,6 +49542,81 @@
       "rc_year": 2025
     },
     {
+      "player_id": "518886",
+      "player_name": "Craig Kimbrel",
+      "team": "KC",
+      "current_season": null,
+      "career": {
+        "summary": "Craig Kimbrel has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..000",
+          "SLG": "..000",
+          "OPS": "..000",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        },
+        {
+          "year": 2018,
+          "label": "2018",
+          "is_rc_year": false
+        },
+        {
+          "year": 2017,
+          "label": "2017",
+          "is_rc_year": false
+        },
+        {
+          "year": 2016,
+          "label": "2016",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": null
+    },
+    {
       "player_id": "663738",
       "player_name": "Daniel Lynch IV",
       "team": "KC",
@@ -48137,6 +49754,58 @@
         }
       ],
       "rc_year": 2026
+    },
+    {
+      "player_id": "687394",
+      "player_name": "Jack Brannigan",
+      "team": "KC",
+      "current_season": {
+        "season": 2026,
+        "summary": "Jack Brannigan is having a season highlighted by 0 home runs, ..000 batting average, and  WAR.",
+        "stat_card": {
+          "WAR": "",
+          "AB": "1",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..000",
+          "SLG": "..000",
+          "OPS": "..000",
+          "OPS+": ""
+        }
+      },
+      "career": {
+        "summary": "Jack Brannigan has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..000",
+          "SLG": "..000",
+          "OPS": "..000",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": null
     },
     {
       "player_id": "670231",
@@ -48580,6 +50249,93 @@
       "rc_year": null
     },
     {
+      "player_id": "664702",
+      "player_name": "Myles Straw",
+      "team": "KC",
+      "current_season": {
+        "season": 2026,
+        "summary": "Myles Straw is having a season highlighted by 3 home runs, ..241 batting average, and  WAR.",
+        "stat_card": {
+          "WAR": "",
+          "AB": "295",
+          "H": "71",
+          "HR": "3",
+          "BA": "..241",
+          "R": "44",
+          "RBI": "26",
+          "SB": "7",
+          "OBP": "..304",
+          "SLG": "..342",
+          "OPS": "..646",
+          "OPS+": ""
+        }
+      },
+      "career": {
+        "summary": "Myles Straw has produced  career WAR with 13 home runs, 572 hits, and a ..246 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "572",
+          "HR": "13",
+          "BA": "..246",
+          "R": "346",
+          "RBI": "183",
+          "SB": "108",
+          "OBP": "..314",
+          "SLG": "..319",
+          "OPS": "..633",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        },
+        {
+          "year": 2017,
+          "label": "2017",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": null
+    },
+    {
       "player_id": "663878",
       "player_name": "Nate Pearson",
       "team": "KC",
@@ -48757,26 +50513,6 @@
         }
       ],
       "rc_year": 2025
-    },
-    {
-      "player_id": "676510",
-      "player_name": "Nolan Hoffman",
-      "team": "KC",
-      "current_season": null,
-      "career": null,
-      "checklist_years": [
-        {
-          "year": 2026,
-          "label": "2026 (RC)",
-          "is_rc_year": true
-        },
-        {
-          "year": 2019,
-          "label": "2019",
-          "is_rc_year": false
-        }
-      ],
-      "rc_year": 2026
     },
     {
       "player_id": "677976",
@@ -49011,21 +50747,6 @@
       "rc_year": null
     },
     {
-      "player_id": "702352",
-      "player_name": "Spencer Bivens",
-      "team": "KC",
-      "current_season": null,
-      "career": null,
-      "checklist_years": [
-        {
-          "year": 2025,
-          "label": "2025 (RC)",
-          "is_rc_year": true
-        }
-      ],
-      "rc_year": 2025
-    },
-    {
       "player_id": "663568",
       "player_name": "Stephen Kolek",
       "team": "KC",
@@ -49074,21 +50795,6 @@
         }
       ],
       "rc_year": 2024
-    },
-    {
-      "player_id": "686632",
-      "player_name": "Steven Zobac",
-      "team": "KC",
-      "current_season": null,
-      "career": null,
-      "checklist_years": [
-        {
-          "year": 2022,
-          "label": "2022",
-          "is_rc_year": false
-        }
-      ],
-      "rc_year": null
     },
     {
       "player_id": "664062",
@@ -49641,6 +51347,56 @@
       "rc_year": null
     },
     {
+      "player_id": "605280",
+      "player_name": "Clay Holmes",
+      "team": "LAD",
+      "current_season": null,
+      "career": {
+        "summary": "Clay Holmes has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "1",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..000",
+          "SLG": "..000",
+          "OPS": "..000",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": null
+    },
+    {
       "player_id": "687221",
       "player_name": "Dalton Rushing",
       "team": "LAD",
@@ -49886,7 +51642,7 @@
       "team": "LAD",
       "current_season": {
         "season": 2026,
-        "summary": "Freddie Freeman is currently 12th in hits this season.",
+        "summary": "Freddie Freeman is currently 13th in hits this season.",
         "stat_card": {
           "WAR": "",
           "AB": "579",
@@ -50209,7 +51965,7 @@
       "team": "LAD",
       "current_season": {
         "season": 2026,
-        "summary": "Josue De Paula is currently 9th in batting average and 3rd in OPS this season.",
+        "summary": "Josue De Paula is currently 8th in batting average and 2nd in OPS this season.",
         "stat_card": {
           "WAR": "",
           "AB": "31",
@@ -50691,15 +52447,6 @@
       "rc_year": 2025
     },
     {
-      "player_id": "691947",
-      "player_name": "Ronan Kopp",
-      "team": "LAD",
-      "current_season": null,
-      "career": null,
-      "checklist_years": [],
-      "rc_year": null
-    },
-    {
       "player_id": "668904",
       "player_name": "Royce Lewis",
       "team": "LAD",
@@ -50827,7 +52574,7 @@
       "team": "LAD",
       "current_season": {
         "season": 2026,
-        "summary": "Shohei Ohtani is currently 16th in home runs and 17th in OPS this season.",
+        "summary": "Shohei Ohtani is currently 16th in home runs and 15th in OPS this season.",
         "stat_card": {
           "WAR": "",
           "AB": "523",
@@ -51532,7 +53279,7 @@
       "team": "WSH",
       "current_season": {
         "season": 2026,
-        "summary": "Andrés Chaparro is currently 18th in OPS this season.",
+        "summary": "Andrés Chaparro is currently 16th in OPS this season.",
         "stat_card": {
           "WAR": "",
           "AB": "198",
@@ -52499,7 +54246,7 @@
       "team": "WSH",
       "current_season": {
         "season": 2026,
-        "summary": "James Wood is currently 16th in home runs, 16th in OPS, and 2nd in runs this season.",
+        "summary": "James Wood is currently 16th in home runs, 14th in OPS, and 2nd in runs this season.",
         "stat_card": {
           "WAR": "",
           "AB": "513",
@@ -52780,26 +54527,6 @@
       "rc_year": null
     },
     {
-      "player_id": "663362",
-      "player_name": "Matt Waldron",
-      "team": "WSH",
-      "current_season": null,
-      "career": null,
-      "checklist_years": [
-        {
-          "year": 2024,
-          "label": "2024 (RC)",
-          "is_rc_year": true
-        },
-        {
-          "year": 2025,
-          "label": "2025",
-          "is_rc_year": false
-        }
-      ],
-      "rc_year": 2024
-    },
-    {
       "player_id": "683083",
       "player_name": "Nasim Nuñez",
       "team": "WSH",
@@ -52909,6 +54636,81 @@
       "rc_year": null
     },
     {
+      "player_id": "601713",
+      "player_name": "Nick Pivetta",
+      "team": "WSH",
+      "current_season": null,
+      "career": {
+        "summary": "Nick Pivetta has produced  career WAR with 0 home runs, 9 hits, and a ..081 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "9",
+          "HR": "0",
+          "BA": "..081",
+          "R": "7",
+          "RBI": "1",
+          "SB": "0",
+          "OBP": "..105",
+          "SLG": "..090",
+          "OPS": "..195",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2021,
+          "label": "2021",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        },
+        {
+          "year": 2018,
+          "label": "2018",
+          "is_rc_year": false
+        },
+        {
+          "year": 2017,
+          "label": "2017",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": null
+    },
+    {
       "player_id": "687377",
       "player_name": "Orlando Ribalta",
       "team": "WSH",
@@ -53005,6 +54807,56 @@
         {
           "year": 2022,
           "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2019,
+          "label": "2019",
+          "is_rc_year": false
+        },
+        {
+          "year": 2018,
+          "label": "2018",
+          "is_rc_year": false
+        }
+      ],
+      "rc_year": null
+    },
+    {
+      "player_id": "621368",
+      "player_name": "Taylor Hearn",
+      "team": "WSH",
+      "current_season": null,
+      "career": {
+        "summary": "Taylor Hearn has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
+        "stat_card": {
+          "WAR": "",
+          "H": "0",
+          "HR": "0",
+          "BA": "..000",
+          "R": "0",
+          "RBI": "0",
+          "SB": "0",
+          "OBP": "..000",
+          "SLG": "..000",
+          "OPS": "..000",
+          "OPS+": ""
+        }
+      },
+      "checklist_years": [
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2022,
+          "label": "2022",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
           "is_rc_year": false
         },
         {
@@ -53193,12 +55045,12 @@
       "rc_year": null
     },
     {
-      "player_id": "681810",
-      "player_name": "Austin Warren",
+      "player_id": "681911",
+      "player_name": "Alex Vesia",
       "team": "NYM",
       "current_season": {
         "season": 2026,
-        "summary": "Austin Warren is having a season highlighted by 0 home runs, ..000 batting average, and  WAR.",
+        "summary": "Alex Vesia is having a season highlighted by 0 home runs, ..000 batting average, and  WAR.",
         "stat_card": {
           "WAR": "",
           "AB": "0",
@@ -53215,7 +55067,7 @@
         }
       },
       "career": {
-        "summary": "Austin Warren has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
+        "summary": "Alex Vesia has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
         "stat_card": {
           "WAR": "",
           "H": "0",
@@ -53224,20 +55076,45 @@
           "R": "0",
           "RBI": "0",
           "SB": "0",
-          "OBP": "..000",
+          "OBP": "..250",
           "SLG": "..000",
-          "OPS": "..000",
+          "OPS": "..250",
           "OPS+": ""
         }
       },
       "checklist_years": [
         {
-          "year": 2022,
-          "label": "2022 (RC)",
+          "year": 2021,
+          "label": "2021 (RC)",
           "is_rc_year": true
+        },
+        {
+          "year": 2026,
+          "label": "2026",
+          "is_rc_year": false
+        },
+        {
+          "year": 2025,
+          "label": "2025",
+          "is_rc_year": false
+        },
+        {
+          "year": 2024,
+          "label": "2024",
+          "is_rc_year": false
+        },
+        {
+          "year": 2023,
+          "label": "2023",
+          "is_rc_year": false
+        },
+        {
+          "year": 2020,
+          "label": "2020",
+          "is_rc_year": false
         }
       ],
-      "rc_year": 2022
+      "rc_year": 2021
     },
     {
       "player_id": "666182",
@@ -53245,7 +55122,7 @@
       "team": "NYM",
       "current_season": {
         "season": 2026,
-        "summary": "Bo Bichette is currently 14th in hits this season.",
+        "summary": "Bo Bichette is currently 15th in hits this season.",
         "stat_card": {
           "WAR": "",
           "AB": "638",
@@ -53424,7 +55301,7 @@
       "team": "NYM",
       "current_season": {
         "season": 2026,
-        "summary": "Carson Benge is currently 10th in hits this season.",
+        "summary": "Carson Benge is currently 11th in hits this season.",
         "stat_card": {
           "WAR": "",
           "AB": "595",
@@ -54180,7 +56057,7 @@
       "team": "NYM",
       "current_season": {
         "season": 2026,
-        "summary": "Juan Soto is currently 11th in OPS this season.",
+        "summary": "Juan Soto is currently 9th in OPS this season.",
         "stat_card": {
           "WAR": "",
           "AB": "400",
@@ -54848,30 +56725,15 @@
       "rc_year": null
     },
     {
-      "player_id": "476594",
-      "player_name": "Robert Stock",
+      "player_id": "663929",
+      "player_name": "Riley Thompson",
       "team": "NYM",
       "current_season": null,
-      "career": {
-        "summary": "Robert Stock has produced  career WAR with 0 home runs, 0 hits, and a ..000 batting average.",
-        "stat_card": {
-          "WAR": "",
-          "H": "0",
-          "HR": "0",
-          "BA": "..000",
-          "R": "0",
-          "RBI": "0",
-          "SB": "0",
-          "OBP": "..000",
-          "SLG": "..000",
-          "OPS": "..000",
-          "OPS+": ""
-        }
-      },
+      "career": null,
       "checklist_years": [
         {
-          "year": 2019,
-          "label": "2019",
+          "year": 2021,
+          "label": "2021",
           "is_rc_year": false
         }
       ],
