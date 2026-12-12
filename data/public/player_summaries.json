@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T02:41:15.292Z",
+  "updated_at": "2026-12-12T02:32:35.073Z",
   "season": 2026,
   "players": [
     {
@@ -25,18 +25,18 @@
         }
       },
       "career": {
-        "summary": "Alika Williams has produced  career WAR with 4 home runs, 96 hits, and a ..238 batting average.",
+        "summary": "Alika Williams has produced  career WAR with 4 home runs, 96 hits, and a ..239 batting average.",
         "stat_card": {
           "WAR": "",
           "H": "96",
           "HR": "4",
-          "BA": "..238",
+          "BA": "..239",
           "R": "49",
           "RBI": "27",
           "SB": "3",
           "OBP": "..284",
-          "SLG": "..355",
-          "OPS": "..639",
+          "SLG": "..356",
+          "OPS": "..640",
           "OPS+": ""
         }
       },
@@ -9351,7 +9351,7 @@
           "H": "1040",
           "HR": "201",
           "BA": "..243",
-          "R": "623",
+          "R": "624",
           "RBI": "610",
           "SB": "68",
           "OBP": "..318",
@@ -11777,9 +11777,9 @@
           "R": "152",
           "RBI": "148",
           "SB": "33",
-          "OBP": "..305",
+          "OBP": "..304",
           "SLG": "..389",
-          "OPS": "..694",
+          "OPS": "..693",
           "OPS+": ""
         }
       },
@@ -29622,18 +29622,18 @@
         }
       },
       "career": {
-        "summary": "Jackson Chourio has produced  career WAR with 67 home runs, 445 hits, and a ..278 batting average.",
+        "summary": "Jackson Chourio has produced  career WAR with 67 home runs, 444 hits, and a ..278 batting average.",
         "stat_card": {
           "WAR": "",
-          "H": "445",
+          "H": "444",
           "HR": "67",
           "BA": "..278",
           "R": "264",
           "RBI": "232",
           "SB": "66",
           "OBP": "..328",
-          "SLG": "..471",
-          "OPS": "..799",
+          "SLG": "..470",
+          "OPS": "..798",
           "OPS+": ""
         }
       },
@@ -29831,18 +29831,18 @@
         }
       },
       "career": {
-        "summary": "Joey Ortiz has produced  career WAR with 27 home runs, 320 hits, and a ..244 batting average.",
+        "summary": "Joey Ortiz has produced  career WAR with 27 home runs, 322 hits, and a ..245 batting average.",
         "stat_card": {
           "WAR": "",
-          "H": "320",
+          "H": "322",
           "HR": "27",
-          "BA": "..244",
+          "BA": "..245",
           "R": "173",
           "RBI": "156",
           "SB": "34",
-          "OBP": "..308",
-          "SLG": "..366",
-          "OPS": "..674",
+          "OBP": "..309",
+          "SLG": "..368",
+          "OPS": "..677",
           "OPS+": ""
         }
       },
@@ -30394,12 +30394,12 @@
           "H": "755",
           "HR": "103",
           "BA": "..272",
-          "R": "426",
+          "R": "425",
           "RBI": "409",
           "SB": "24",
-          "OBP": "..354",
-          "SLG": "..442",
-          "OPS": "..796",
+          "OBP": "..353",
+          "SLG": "..441",
+          "OPS": "..794",
           "OPS+": ""
         }
       },
@@ -40883,8 +40883,8 @@
           "RBI": "234",
           "SB": "64",
           "OBP": "..298",
-          "SLG": "..354",
-          "OPS": "..652",
+          "SLG": "..355",
+          "OPS": "..653",
           "OPS+": ""
         }
       },
@@ -41849,7 +41849,7 @@
           "HR": "14",
           "BA": "..223",
           "R": "121",
-          "RBI": "93",
+          "RBI": "94",
           "SB": "38",
           "OBP": "..307",
           "SLG": "..330",
