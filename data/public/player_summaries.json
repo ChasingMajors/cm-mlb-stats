@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T00:59:50.403Z",
+  "updated_at": "2026-12-15T06:44:30.167Z",
   "season": 2026,
   "players": [
     {
@@ -24728,15 +24728,6 @@
           "is_rc_year": false
         }
       ],
-      "rc_year": null
-    },
-    {
-      "player_id": "687721",
-      "player_name": "Cameron Weston",
-      "team": "MIA",
-      "current_season": null,
-      "career": null,
-      "checklist_years": [],
       "rc_year": null
     },
     {
